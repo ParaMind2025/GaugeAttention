@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# RiemannFormer: A Framework for Attention in Curved Spaces
+# GaugeAttention: Holonomic Self-Attention in Curved Space
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Github](https://img.shields.io/badge/Github-RiemannFormer-black?logo=github)](https://github.com)
@@ -17,7 +17,7 @@ matter tells spacetime how to curve.”
 
 </div>
 
-Official implementation of the paper **"RiemannFormer: A Framework for Attention in Curved Spaces"**.
+Official implementation of the paper **"GaugeAttention: Holonomic Self-Attention in Curved Space"**.
 
 We introduce **RiemannFormer**, a paradigm shift that reimagines the Transformer through the lens of differential geometry. By rejecting the implicit flat Euclidean assumption of standard Self-Attention, we posit that token embeddings reside on a **Curved Riemannian Manifold**.
 
@@ -92,11 +92,14 @@ This allows the model to spatially expand salient regions (foreground) and compr
 If you find this work helpful or inspiring, please cite us:
 
 ```bibtex
-@article{2025riemannformer,
-  title={RiemannFormer: A Framework for Attention in Curved Spaces},
-  author={Zhongping Ji},
-  journal={arXiv preprint arXiv:2506.07405},
-  year={2025}
+@misc{ji2026gaugeattentionholonomicselfattentioncurved,
+      title={GaugeAttention: Holonomic Self-Attention in Curved Space}, 
+      author={Zhongping Ji},
+      year={2026},
+      eprint={2506.07405},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2506.07405}, 
 }
 ```
 
